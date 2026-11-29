@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A computing student portfolio featuring networking and distributed computing coursework.">
+  <title>yuqingdang | Computing Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Back to top"><span class="brand-mark">YD</span><span>yuqingdang</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#approach">Approach</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Student portfolio · Networking &amp; distributed computing</p>
+        <h1 id="hero-title">Learning how systems connect, communicate, and scale.</h1>
+        <p class="intro">A small portfolio of coursework experiments in network communication and distributed computing.</p>
+        <a class="button" href="#work">Explore the work</a>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <span class="node node-a"></span><span class="node node-b"></span><span class="node node-c"></span><span class="node node-d"></span>
+        <span class="wire wire-a"></span><span class="wire wire-b"></span><span class="wire wire-c"></span><span class="wire wire-d"></span>
+        <div class="visual-label">CLIENT <span>↔</span> SERVER</div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading"><p class="eyebrow">About</p><h2>Curiosity through practical experiments</h2></div>
+      <p>I am a computing student exploring how software behaves when data moves between processes and machines. This page presents coursework exercises and the methods used to test them.</p>
+    </section>
+
+    <section class="section work" id="work">
+      <div class="section-heading"><p class="eyebrow">Selected work</p><h2>Projects and experiments</h2></div>
+      <article class="project-card">
+        <div class="project-copy">
+          <p class="project-type">Python · Socket programming · Packet analysis</p>
+          <h3>Video streaming with TCP and UDP</h3>
+          <p>Built two local video streaming implementations, then compared complete frame delivery and application-level delay. Wireshark traces show the TCP connection setup and UDP datagram flow.</p>
+          <ul class="tags" aria-label="Project topics"><li>TCP</li><li>UDP</li><li>Wireshark</li></ul>
+        </div>
+        <div class="project-stat" aria-label="Project test video contained 250 frames"><strong>250</strong><span>video frames tested</span></div>
+      </article>
+      <p class="work-note">More coursework projects will be added as they are completed.</p>
+    </section>
+
+    <section class="section approach" id="approach">
+      <div class="section-heading"><p class="eyebrow">Approach</p><h2>Build, observe, explain</h2></div>
+      <div class="steps">
+        <div><span class="step-number">01</span><h3>Build</h3><p>Implement a small working system with a clear test case.</p></div>
+        <div><span class="step-number">02</span><h3>Observe</h3><p>Collect runtime output and packet captures to see what happened.</p></div>
+        <div><span class="step-number">03</span><h3>Explain</h3><p>Compare the results and describe what the evidence can support.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>yuqingdang · Computing Portfolio</span><span>Built for CSI205TC coursework</span></footer>
+</body>
+</html>

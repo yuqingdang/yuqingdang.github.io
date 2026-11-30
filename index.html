@@ -1,67 +1,38 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A computing student portfolio featuring networking and distributed computing coursework.">
-  <title>yuqingdang | Computing Portfolio</title>
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="yuqingdang's portfolio of networking, distributed computing and machine learning projects.">
+  <title>yuqingdang — Computing Portfolio</title><link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="Back to top"><span class="brand-mark">YD</span><span>yuqingdang</span></a>
-    <nav aria-label="Main navigation">
-      <a href="#about">About</a>
-      <a href="#work">Work</a>
-      <a href="#approach">Approach</a>
-    </nav>
-  </header>
-
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header"><div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="yuqingdang home"><span class="logo">y<span>.</span></span> yuqingdang</a>
+    <nav aria-label="Main navigation"><a class="current" aria-current="page" href="index.html">Home</a><a href="projects.html">Projects</a><a href="about.html">About</a></nav>
+    <span class="header-tag">COMPUTING PORTFOLIO <i></i></span>
+  </div></header>
   <main id="main">
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">Student portfolio · Networking &amp; distributed computing</p>
-        <h1 id="hero-title">Learning how systems connect, communicate, and scale.</h1>
-        <p class="intro">A small portfolio of coursework experiments in network communication and distributed computing.</p>
-        <a class="button" href="#work">Explore the work</a>
+    <section class="hero wrap">
+      <div class="hero-copy"><p class="eyebrow">01 / NETWORKS &amp; DISTRIBUTED SYSTEMS</p>
+        <h1>Making sense of <em>connected</em> systems<span class="orange">.</span></h1>
+        <p>I’m yuqingdang, a computing student building practical experiments to understand how software communicates, processes data, and learns from it.</p>
+        <div class="actions"><a class="button" href="projects.html">View projects <span aria-hidden="true">↗</span></a><a class="plain-link" href="about.html">More about me <span aria-hidden="true">→</span></a></div>
       </div>
-      <div class="hero-visual" aria-hidden="true">
-        <span class="node node-a"></span><span class="node node-b"></span><span class="node node-c"></span><span class="node node-d"></span>
-        <span class="wire wire-a"></span><span class="wire wire-b"></span><span class="wire wire-c"></span><span class="wire wire-d"></span>
-        <div class="visual-label">CLIENT <span>↔</span> SERVER</div>
+      <div class="hero-art" role="img" aria-label="Illustration of four connected network nodes"><div class="art-head">SYSTEM / 001 <span>● ONLINE</span></div>
+        <svg viewBox="0 0 520 340" aria-hidden="true" focusable="false"><path class="fine" d="M82 215 C150 70 265 110 427 100 M93 240 C195 330 335 280 432 105"/><path class="strong" d="M82 215 L208 115 L340 215 L430 100"/><circle class="ring" cx="208" cy="115" r="36"/><circle class="ring" cx="340" cy="215" r="36"/><circle class="dot" cx="82" cy="215" r="10"/><circle class="dot" cx="208" cy="115" r="10"/><circle class="dot" cx="340" cy="215" r="10"/><circle class="dot warm" cx="430" cy="100" r="11"/><text x="45" y="255">CLIENT</text><text x="174" y="73">NETWORK</text><text x="310" y="266">DATA</text><text x="401" y="62">SERVER</text></svg>
+        <div class="art-foot"><span>01 / CONNECTION</span><span>TCP · UDP · HTTP</span></div>
       </div>
     </section>
-
-    <section class="section about" id="about">
-      <div class="section-heading"><p class="eyebrow">About</p><h2>Curiosity through practical experiments</h2></div>
-      <p>I am a computing student exploring how software behaves when data moves between processes and machines. This page presents coursework exercises and the methods used to test them.</p>
-    </section>
-
-    <section class="section work" id="work">
-      <div class="section-heading"><p class="eyebrow">Selected work</p><h2>Projects and experiments</h2></div>
-      <article class="project-card">
-        <div class="project-copy">
-          <p class="project-type">Python · Socket programming · Packet analysis</p>
-          <h3>Video streaming with TCP and UDP</h3>
-          <p>Built two local video streaming implementations, then compared complete frame delivery and application-level delay. Wireshark traces show the TCP connection setup and UDP datagram flow.</p>
-          <ul class="tags" aria-label="Project topics"><li>TCP</li><li>UDP</li><li>Wireshark</li></ul>
-        </div>
-        <div class="project-stat" aria-label="Project test video contained 250 frames"><strong>250</strong><span>video frames tested</span></div>
-      </article>
-      <p class="work-note">More coursework projects will be added as they are completed.</p>
-    </section>
-
-    <section class="section approach" id="approach">
-      <div class="section-heading"><p class="eyebrow">Approach</p><h2>Build, observe, explain</h2></div>
-      <div class="steps">
-        <div><span class="step-number">01</span><h3>Build</h3><p>Implement a small working system with a clear test case.</p></div>
-        <div><span class="step-number">02</span><h3>Observe</h3><p>Collect runtime output and packet captures to see what happened.</p></div>
-        <div><span class="step-number">03</span><h3>Explain</h3><p>Compare the results and describe what the evidence can support.</p></div>
+    <section class="intro-band"><div class="wrap intro-grid"><div><p class="eyebrow">THE FOCUS</p><h2>Theory meets<br>real traffic.</h2></div><p>From a video frame moving across a socket to a model trained with Spark, I learn by building, measuring, and explaining what the evidence shows.</p></div></section>
+    <section class="work-preview wrap"><div class="section-top"><div><p class="eyebrow">SELECTED WORK</p><h2>A few things I’ve built.</h2></div><a class="plain-link" href="projects.html">All projects ↗</a></div>
+      <div class="cards">
+        <article class="card"><span class="card-no">01 / NETWORKS</span><div class="icon">↔</div><h3>Video streaming with TCP &amp; UDP</h3><p>Two Python streaming systems, one 250-frame video, and Wireshark packet analysis.</p><a href="projects.html#streaming">Explore project ↗</a></article>
+        <article class="card"><span class="card-no">02 / DISTRIBUTED DATA</span><div class="icon">{ }</div><h3>Word counting at three scales</h3><p>One dataset processed with standard Python, Hadoop MapReduce, and Apache Spark.</p><a href="projects.html#word-count">Explore project ↗</a></article>
+        <article class="card"><span class="card-no">03 / MACHINE LEARNING</span><div class="icon">✳</div><h3>Classifying Iris flowers</h3><p>A Spark MLlib pipeline for training, predicting, and evaluating three Iris classes.</p><a href="projects.html#machine-learning">Explore project ↗</a></article>
       </div>
     </section>
   </main>
+  <footer><div class="wrap footer-inner"><span>© 2026 yuqingdang</span><span>Built with curiosity, tested with evidence.</span><a href="about.html">About this portfolio ↗</a></div></footer>
+</body></html>
 
-  <footer><span>yuqingdang · Computing Portfolio</span><span>Built for CSI205TC coursework</span></footer>
-</body>
-</html>
